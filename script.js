@@ -6,12 +6,16 @@ document.addEventListener('DOMContentLoaded', function () {
   dropdownToggle.addEventListener('click', function (e) {
     e.preventDefault();
     dropdownMenu.classList.toggle('show');
+    dropdownToggle.classList.remove('false');
+    dropdownToggle.classList.add('true');
   });
 
   // Close dropdown when clicking outside
   window.addEventListener('click', function (e) {
     if (!e.target.closest('#dropdownToggle')) {
       dropdownMenu.classList.remove('show');
+      dropdownToggle.classList.remove('true');
+      dropdownToggle.classList.add('false');
     }
   });
 });
