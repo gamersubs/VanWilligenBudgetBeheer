@@ -40,12 +40,12 @@ img {
   display: block;
   color: rgb(0, 0, 0);
   padding: 14px 20px;
-  border-radius: 10px;
+  background-color: rgba(0,0,0,.125);
   text-decoration: none;
 }
 
 .menu li a:hover {
-  background-color: #57575780;
+  background-color: rgba(0,0,0,.25;
 }
 
 .dropdown-content {
@@ -182,6 +182,10 @@ div.scrollmenu a:hover {
 
 ul {
   list-style-type: none;
+  background-color: rgba(0,0,0,.125);
+}
+ul:hover {
+  background-color: rgba(0,0,0,.25);
 }
 .block {
   width: 300px;
