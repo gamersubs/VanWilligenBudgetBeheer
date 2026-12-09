@@ -40,6 +40,7 @@ img {
   display: block;
   color: rgb(0, 0, 0);
   padding: 14px 20px;
+  border-radius: 10px;
   text-decoration: none;
 }
 
@@ -52,6 +53,8 @@ img {
   background-color: #44444480;
   min-width: 160px;
   top: 100%;
+  border-radius: 10px;
+  border-top-left-radius: revert;
   left: 0;
   z-index: 90;
   max-height: 0;
@@ -72,6 +75,8 @@ img {
 
 .dropdown-content.show {
   max-height: 500px;
+  border-radius: 10px;
+  border-top-left-radius: revert;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
