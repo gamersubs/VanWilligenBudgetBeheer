@@ -6,8 +6,8 @@ document.addEventListener('DOMContentLoaded', function () {
   dropdownToggle.addEventListener('click', function (e) {
     e.preventDefault();
     dropdownMenu.classList.toggle('show');
-    dropdownToggle.classList.remove('false');
-    dropdownToggle.classList.add('true');
+    dropdownToggle.classList.toggle('false');
+    dropdownToggle.classList.toggle('true');
   });
 
   // Close dropdown when clicking outside
