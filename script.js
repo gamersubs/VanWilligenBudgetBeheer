@@ -1,21 +1,22 @@
 document.addEventListener('DOMContentLoaded', function () {
   const dropdownToggle = document.getElementById('dropdownToggle');
   const dropdownMenu = document.getElementById('dropdownMenu');
+  const dropdownLiid = document.getElementById('liid');
 
   // Dropdown toggle
   dropdownToggle.addEventListener('click', function (e) {
     e.preventDefault();
     dropdownMenu.classList.toggle('show');
-    dropdownToggle.classList.toggle('false');
-    dropdownToggle.classList.toggle('true');
+    dropdownLiid.classList.toggle('false');
+    dropdownLiid.classList.toggle('true');
   });
 
   // Close dropdown when clicking outside
   window.addEventListener('click', function (e) {
     if (!e.target.closest('#dropdownToggle')) {
       dropdownMenu.classList.remove('show');
-      dropdownToggle.classList.remove('true');
-      dropdownToggle.classList.add('false');
+      dropdownLiid.classList.toggle('true');
+      dropdownLiid.classList.toggle('false');
     }
   });
 });
