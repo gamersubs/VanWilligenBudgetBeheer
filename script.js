@@ -15,8 +15,8 @@ document.addEventListener('DOMContentLoaded', function () {
   window.addEventListener('click', function (e) {
     if (!e.target.closest('#dropdownToggle')) {
       dropdownMenu.classList.remove('show');
-      dropdownLiid.classList.toggle('true');
-      dropdownLiid.classList.toggle('false');
+      dropdownLiid.classList.remove('true');
+      dropdownLiid.classList.add('false');
     }
   });
 });
