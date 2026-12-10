@@ -57,13 +57,7 @@ img {
   display: block;
   color: rgb(0, 0, 0);
   padding: 14px 20px;
-  background-color: rgba(0,0,0,.125);
   text-decoration: none;
-}
-
-.menu li a:hover {
-  background-color: #57575780;
-  border-radius: 10px;
 }
 
 .dropdown-content {
