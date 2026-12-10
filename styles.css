@@ -32,8 +32,25 @@ img {
   display: flex;
 }
 
+.toggled.false {
+  border-radius: 10px;
+  background-color: rgba(0,0,0,.125);
+}
+
+.toggled.false:hover {
+  background-color: rgba(0,0,0,.25);
+}
+
+.toggled.true {
+  border-radius: 10px;
+  border-bottom-left-radius: revert;
+  border-bottom-right-radius: revert;
+  background-color: rgba(0,0,0,.25);
+}
+
 .menu > li {
   position: relative;
+  border-radius: 10px;
 }
 
 .menu li a {
@@ -46,6 +63,7 @@ img {
 
 .menu li a:hover {
   background-color: #57575780;
+  border-radius: 10px;
 }
 
 .dropdown-content {
