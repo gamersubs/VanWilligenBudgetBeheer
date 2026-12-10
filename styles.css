@@ -57,7 +57,7 @@ img {
   display: block;
   color: rgb(0, 0, 0);
   padding: 14px 20px;
-  border-radius: 10px;
+  background-color: rgba(0,0,0,.125);
   text-decoration: none;
 }
 
