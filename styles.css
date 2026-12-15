@@ -196,6 +196,7 @@ div.scrollmenu a.lijsten:hover {
 div.scrollmenu a.block:hover {
   margin: 0px;
   width: 320px;
+  text-wrap: auto;
   font-size: xx-large;
 }
 
@@ -211,6 +212,7 @@ ul {
 
 .block {
   width: 300px;
+  text-wrap: auto;
   vertical-align: top;
 }
 .lijsten {
