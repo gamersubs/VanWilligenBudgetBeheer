@@ -205,7 +205,7 @@ ul {
 }
 
 .block {
-  width: 300px;
+  width: auto;
   vertical-align: top;
 }
 .lijsten {
