@@ -61,10 +61,7 @@ rightBtn.addEventListener('click', () => {
 });
 
 // 3. Show/hide floating arrows at edges
-const updateButtons = () => {
-  leftBtn.disabled = scrollMenu.scrollLeft <= 0;
-  rightBtn.disabled = scrollMenu.scrollLeft + scrollMenu.clientWidth >= scrollMenu.scrollWidth - 1;
-};
+
 
 scrollMenu.addEventListener('scroll', updateButtons);
 window.addEventListener('resize', updateButtons);
