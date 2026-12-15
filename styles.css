@@ -48,6 +48,10 @@ img {
   background-color: rgba(0,0,0,.25);
 }
 
+.toggled.true:hover {
+  background-color: #5757574b;
+}
+
 .menu > li {
   position: relative;
   border-radius: 10px;
