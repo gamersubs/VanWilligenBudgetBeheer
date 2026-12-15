@@ -195,7 +195,7 @@ div.scrollmenu a.lijsten:hover {
 
 div.scrollmenu a.block:hover {
   margin: 0px;
-  width: 400px;
+  width: 100%;
   text-wrap: auto;
   font-size: xx-large;
 }
