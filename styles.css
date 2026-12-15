@@ -188,16 +188,8 @@ div.scrollmenu a {
   margin: 10px;
   text-decoration: none;
 }
-div.scrollmenu a.lijsten:hover {
+div.scrollmenu a:hover {
   margin: 0px;
-  font-size: xx-large;
-}
-
-div.scrollmenu a.block:hover {
-  margin: 0px;
-  height: auto;
-  width: auto;
-  text-wrap: auto;
   font-size: xx-large;
 }
 
