@@ -175,7 +175,31 @@ textarea {
 div.scrollmenu {
   background-color: rgb(255, 255, 200);
   overflow: auto;
+  display: flex;
+  gap: 1rem;
+  flex: 1;
   white-space: nowrap;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+div.scrollmenu::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-btn {
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  flex-shrink: 0; /* Prevents arrows from squishing */
+}
+
+.scroll-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
 }
 
 div.scrollmenu a {
