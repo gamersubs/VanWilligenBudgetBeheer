@@ -39,3 +39,16 @@ function topFunction() {
   document.body.scrollTop = 0; // For Safari
   document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
 }
+const scrollMenu = document.querySelector('.scrollmenu');
+
+scrollMenu.addEventListener('wheel', (e) => {
+  // Check if the user is scrolling vertically (standard mouse wheel)
+  if (e.deltaY !== 0) {
+    // Prevent the whole page from scrolling vertically
+    e.preventDefault();
+    
+    // Translate vertical scroll into horizontal scroll
+    scrollMenu.scrollLeft += e.deltaY;
+  }
+}, { passive: false });
+
