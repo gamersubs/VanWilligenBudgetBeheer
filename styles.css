@@ -192,6 +192,12 @@ div.scrollmenu a:hover {
   font-size: xx-large;
 }
 
+div.devider {
+  height: 10px;
+  background-color: black;
+  color: black;
+}
+
 ul {
   list-style-type: none;
 }
