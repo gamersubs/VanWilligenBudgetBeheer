@@ -190,6 +190,7 @@ div.scrollmenu a {
 }
 div.scrollmenu a:hover {
   margin: 0px;
+  width: auto;
   font-size: xx-large;
 }
 
