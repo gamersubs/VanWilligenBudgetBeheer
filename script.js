@@ -60,13 +60,6 @@ rightBtn.addEventListener('click', () => {
   scrollMenu.scrollBy({ left: 200, behavior: 'smooth' });
 });
 
-// 3. Optional: Disable arrows at the start/end of the menu
-const updateButtons = () => {
-  leftBtn.disabled = scrollMenu.scrollLeft <= 0;
-  // Use a 1px buffer to account for sub-pixel browser rounding
-  rightBtn.disabled = scrollMenu.scrollLeft + scrollMenu.clientWidth >= scrollMenu.scrollWidth - 1;
-};
-
 scrollMenu.addEventListener('scroll', updateButtons);
 window.addEventListener('resize', updateButtons);
 updateButtons(); // Run once on page load
