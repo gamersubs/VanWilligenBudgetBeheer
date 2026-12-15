@@ -189,7 +189,7 @@ div.scrollmenu::-webkit-scrollbar {
 
 .scroll-btn {
   position: absolute;
-  top: 50%;
+  top: 150%;
   transform: translateY(-50%);
   z-index: 10; /* Keeps arrows floating above menu items */
   
