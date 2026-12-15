@@ -210,10 +210,12 @@ div.scrollmenu a {
   text-align: center;
   padding: 14px;
   margin: 10px;
+  height: auto;
   text-decoration: none;
 }
 div.scrollmenu a:hover {
   margin: 0px;
+  height: auto;
   width: auto;
   font-size: xx-large;
 }
@@ -230,10 +232,12 @@ ul {
 
 .block {
   width: auto;
+  height: auto;
   vertical-align: top;
 }
 .lijsten {
   vertical-align: top;
+  height: auto;
 }
 
 #section1 {
