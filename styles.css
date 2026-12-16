@@ -189,8 +189,8 @@ div.scrollmenu::-webkit-scrollbar {
 }
 
 .scroll-btn {
-    position: absolute;
-    top: 144%;
+    position: sticky;
+    top: 35%;
     transform: translateY(-50%);
     z-index: 10;
     background: rgba(0, 0, 0, 0);
