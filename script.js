@@ -43,13 +43,6 @@ const scrollMenu = document.querySelector('.scrollmenu');
 const leftBtn = document.querySelector('.scroll-btn.left');
 const rightBtn = document.querySelector('.scroll-btn.right');
 
-// 1. Mouse wheel horizontal scroll
-scrollMenu.addEventListener('wheel', (e) => {
-  if (e.deltaY !== 0) {
-    e.preventDefault();
-    scrollMenu.scrollLeft += e.deltaY;
-  }
-}, { passive: false });
 
 // 2. Arrow button clicks (smooth scroll)
 leftBtn.addEventListener('click', () => {
