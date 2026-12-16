@@ -192,10 +192,8 @@ div.scrollmenu::-webkit-scrollbar {
   top: 150%;
   transform: translateY(-50%);
   z-index: 10; /* Keeps arrows floating above menu items */
-  
-  background: rgba(255, 255, 255, 0.95);
-  border: 1px solid #ddd;
-  border-radius: 50%;
+  background: rgba(0,0,0,0);
+  font-size: xx-large;
   width: 32px;
   height: 32px;
   cursor: pointer;
